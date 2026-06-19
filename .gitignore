@@ -1,0 +1,5 @@
+*.pbix.user
+*.pbix.user.metadata
+*.pbix.original
+.DS_Store
+Thumbs.db
